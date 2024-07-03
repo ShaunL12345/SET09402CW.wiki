@@ -42,7 +42,8 @@
 5. Once the device is installed click start 
 ![image](https://github.com/ShaunL12345/SET09402CW/assets/123488546/1db65619-2091-4b81-858b-21a603b5fc71)
 
-6. Wait for android phone to be running and fully functional then go to debug in visual studio and select the android device installed
+6. Wait for android phone to be running and fully functional then go to debug <br> 
+in visual studio and select the android device installed<br>
 ![image](https://github.com/ShaunL12345/SET09402CW/assets/123488546/b9296f01-d6a8-4f92-a800-554164e0ec43)
 
 7. run the solution in visual studio
@@ -55,6 +56,7 @@
 1. enable developer mode on windows 10
 <br>![image](https://github.com/ShaunL12345/SET09402CW/assets/123488546/de11b9d8-de27-410c-a454-357ed5d2908f)
 
-2. Set debug mode to windows
+2. Set debug mode to windows<br>
+![image](https://github.com/ShaunL12345/SET09402CW/assets/123488546/4252d21a-ffc3-4e1f-b8dc-ce6950617608)
 
 3. Run the solution
